@@ -1,0 +1,14 @@
+com\monitoring\controller\ConfigController.class
+com\monitoring\controller\StatsController.class
+com\monitoring\repository\UserRepository.class
+com\monitoring\service\MonitoringService.class
+com\monitoring\MonitoringApplication.class
+com\monitoring\entity\StatusLog.class
+com\monitoring\service\AuthService.class
+com\monitoring\repository\StatusLogRepository.class
+com\monitoring\service\CronService.class
+com\monitoring\entity\AppConfig.class
+com\monitoring\config\SecurityConfig.class
+com\monitoring\entity\User.class
+com\monitoring\repository\AppConfigRepository.class
+com\monitoring\controller\AuthController.class
